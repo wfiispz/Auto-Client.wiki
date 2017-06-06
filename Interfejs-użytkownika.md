@@ -1,1 +1,1 @@
-GUI PAGE IN PROGRESS
+## Widok główny aplikacji:  
