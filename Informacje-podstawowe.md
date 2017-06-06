@@ -5,4 +5,4 @@ Dane dotyczące aplikacji:
 - typ: Aplikacja systemu Windows
 
 Instalacja:
-Instalacja dobywa się poprzez uruchomienie kreator instalacji AutoClientSetup.exe, który tworzy plik wykonywalny AutoClient.exe do którego dołączone są biblioteki RestSharp.dll, RestSharp.Newtonsoft.Json.dll oraz przykładowy plik Monitors.dat zawierający adresy monitorów.
+Instalacja dobywa się poprzez uruchomienie kreator instalacji **AutoClientSetup.exe** wykonany poprzez oprogramowanie **Inno Setup**, który tworzy plik wykonywalny **AutoClient.exe** do którego dołączone są biblioteki **RestSharp.dll**, **RestSharp.Newtonsoft.Json.dll** oraz przykładowy plik **Monitors.dat** zawierający adresy monitorów.
