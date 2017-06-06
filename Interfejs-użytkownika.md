@@ -29,7 +29,7 @@
 [![schemat](https://github.com/wfiispz/Auto-Client/blob/master/GuiPrototype/AutoClientMonitorsAdded.png)](https://raw.githubusercontent.com/wfiispz/Auto-Client/blob/master/GuiPrototype/AutoClientMonitorsAdded.png)
 
 ### Widok dodawania monitorów zawiera takie kolumny jak:
-- Index - indeks aplikacji;
+- Index - indeks informujący o kolejności załadowanego monitora;
 - Monitor Address - zadeklarowany adres monitora - pole pozwalające na manualną edycję;
 - User - nazwa użytkownika (http basic authentication) - pole pozwalające na manualną edycję;
 - Password - hasło użytkownika (http basic authentication) - pole pozwalające na manualną edycję;
