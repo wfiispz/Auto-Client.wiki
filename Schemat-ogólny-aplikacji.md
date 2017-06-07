@@ -1,0 +1,1 @@
+[![schemat](https://github.com/wfiispz/Auto-Client/blob/master/Prototypes/AutoClientApplicationMainDiagram.png)](https://raw.githubusercontent.com/wfiispz/Auto-Client/blob/master/Prototypes/AutoClientApplicationMainDiagram.png)
