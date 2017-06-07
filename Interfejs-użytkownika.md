@@ -1,6 +1,6 @@
 ## Widok startowy aplikacji:  
 
-[![schemat](https://github.com/wfiispz/Auto-Client/blob/master/GuiPrototype/AutoClientMain.png)](https://raw.githubusercontent.com/wfiispz/Auto-Client/blob/master/GuiPrototype/AutoClientMain.png)
+[![schemat](https://github.com/wfiispz/Auto-Client/blob/master/Prototypes/AutoClientMain.png)](https://raw.githubusercontent.com/wfiispz/Auto-Client/blob/master/Prototypes/AutoClientMain.png)
 
 ### Opis elementów:
 
@@ -25,8 +25,8 @@
 - 19 - Przycisk kasujący wszystkie logi;
 - 20 - Widok wyświetlający logi aplikacji;
 
-## Widok aplikacji po wczytaniu z pliku lub dodaniu dowolnego monitora:  
-[![schemat](https://github.com/wfiispz/Auto-Client/blob/master/GuiPrototype/AutoClientMonitorsAdded.png)](https://raw.githubusercontent.com/wfiispz/Auto-Client/blob/master/GuiPrototype/AutoClientMonitorsAdded.png)
+## Widok aplikacji po uruchomieniu aplikacji:  
+[![schemat](https://github.com/wfiispz/Auto-Client/blob/master/Prototypes/AutoClientApplicationRunning.png)](https://raw.githubusercontent.com/wfiispz/Auto-Client/blob/master/Prototypes/AutoClientApplicationRunning.png)
 
 ### Widok dodawania monitorów zawiera takie kolumny jak:
 - Index - indeks informujący o kolejności załadowanego monitora;
