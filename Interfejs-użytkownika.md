@@ -35,6 +35,18 @@
 - Password - hasło użytkownika (http basic authentication) - pole pozwalające na manualną edycję;
 - Delete - przycisk pozwalający na skasowanie danego monitora;
 
+### Widok top obciążonych maszyn zawiera podstawowe informacje takie jak:
+- Index - indeks obrazujący kolejność najbardziej obciążonych maszyn;
+- Host - host maszyny;
+- Description - opis maszyny;
+- Metric - metryka pomiaru;
+- BiggestValue - najwyższa wartość z wszystkich pomiarów dla danej maszyny;
+- MaxValue - maksymalna możliwa wartość pomiaru;
+- Unit - jednostka pomiaru;
+- ProcentageValue - wartość procentowa obciążenia;
+- Date - data pomiaru;
+- Id - id maszyny.
+
 ### Widok logów - zawiera podstawowe informacje takie jak:
 - informacja o pustej ścieżce;
 - informacja o pustym pliku z monitorami;
