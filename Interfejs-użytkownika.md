@@ -14,7 +14,7 @@
 - 8 - Przycisk pozwalający na manualne dodanie nowego monitora.
 - 9 - Przycisk czyszczący załadowane monitory.
 - 10 - Widok wyświetlający adresy załadowanych monitorów - pozwala na manualną edycję w aplikacji;
-- 11 - TrackBar pozwalający ustawić częstotliwość odświeżania zasobów monitorów - domyślną wartością jest 1 minuta, najmniejszą to 30 sekund, największą to 21600 sekund;
+- 11 - TrackBar pozwalający ustawić częstotliwość odświeżania zasobów monitorów - domyślną wartością jest 1 minuta, najmniejszą to 10 sekund, największą to 21600 sekund;
 - 12 - Etykietka wyświetlająca wartość częstotliwości odświeżania zasobów monitora;
 - 13 - TrackBar pozwalający ustawić ilość wyświetlanych najbardziej obciążonych maszyn;
 - 14 - Etykietka wyświetlająca wartość ilości wyświetlanych najbardziej obciążonych maszyn;
