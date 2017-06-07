@@ -2,7 +2,7 @@
 
 [![schemat](https://github.com/wfiispz/Auto-Client/blob/master/Prototypes/AutoClientApplication-GetDataAsyncMethod.png)](https://raw.githubusercontent.com/wfiispz/Auto-Client/blob/master/Prototypes/AutoClientApplication-GetDataAsyncMethod.png)
 
-Metoda wykorzystuje paczkę **RestSharp**(http://restsharp.org/) w celu wykonania asynchronicznego requesta Restowego GET. Odpowiedź odsyłana jest w typie JSON. Dlatego do deserializacji odpowiedzi wykorzystywany jest **RestSharp.Newtonsoft.Json**. Autoryzacja odbywa się poprzez **Basic Authorization** przekazanych jako parametry do metody a następnie przekonwertowanych do **Base64**.
+Asynchroniczna metoda wykorzystująca paczkę **RestSharp**(http://restsharp.org/) w celu wykonania requesta Restowego - GET. Odpowiedź odsyłana jest w typie JSON. Dlatego do deserializacji odpowiedzi wykorzystywany jest **RestSharp.Newtonsoft.Json**. Autoryzacja odbywa się poprzez **Basic Authorization** przekazanych jako parametry do metody, a następnie przekonwertowanych do **Base64**.
 
 ## Wykorzystane adresy webservices
 
